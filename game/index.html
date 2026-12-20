@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>LOOPLIGHT 画圈收星 — Draw a Loop, Harvest the Stars</title>
+<meta name="description" content="A flight game where your glowing ribbon trail closes into a loop and harvests every star inside it: 6 sorties, 3 skies, storm clouds, combo loops and lit-runway landings.">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="sky" aria-label="Looplight flight view: chase camera over the coast, ribbon trail behind the aircraft"></canvas>
+
+<div id="banner" class="hidden" role="status"></div>
+<div id="toast" class="hidden" role="status"></div>
+
+<div id="touch-controls" aria-hidden="true">
+  <button id="touch-throttle-up" type="button">THR +</button>
+  <button id="touch-throttle-down" type="button">THR −</button>
+  <button id="touch-brake" type="button">BRAKE</button>
+</div>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-card">
+    <div id="overlay-content"></div>
+  </div>
+</div>
+
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
